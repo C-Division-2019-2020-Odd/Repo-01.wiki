@@ -17,8 +17,7 @@ Height:  46 cm (18 inches)
 Weight:  8 kg (17 lb)
 
 
-https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/time%20twister%201.jpg
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/time%20twister%201.jpg)
 
 ![lego clock](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego2.jpg)
 
