@@ -35,10 +35,10 @@ Weight:  8 kg (17 lb)
 Time Twister Parts list
 
 
-Qty  	PartNum	Color	Description
-2	53788	White	Electric Mindstorms NXT
-5	53787	White	Electric Mindstorms NXT Motor
-1	x71	White	Rubber Belt Small
+|| Qty || PartNum  ||	Color  ||	Description ||
+||2	53788	White	Electric Mindstorms NXT
+||5	53787	White	Electric Mindstorms NXT Motor
+||1	x71	White	Rubber Belt Small
 20	32062	Black	Technic Axle 2 Notched
 412	4519	Light-Gray	Technic Axle 3
 1	3705	Black	Technic Axle 4
