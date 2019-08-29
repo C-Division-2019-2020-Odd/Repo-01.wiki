@@ -40,3 +40,4 @@ Counter chain is a mechanism that counts the pulses that were created by control
 Indicator
 Display portion of the clock, which has the job of visually representing information that is gathered by the remainder of clock mechanisms. Early clocks signaled time by audibly striking bells, minute hands were introduced in 1800s, digital clocks came with the expansion of modern technology in second part of 20th century, and 21st century brought us talking clocks as a part of modern portable computing world (smartphones, tablets, laptops).
 
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/clock-parts-2-small.jpg)
