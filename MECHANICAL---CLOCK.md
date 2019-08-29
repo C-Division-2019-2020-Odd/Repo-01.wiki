@@ -1,2 +1,4 @@
+![picture 2](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/mch%20clk%202.jpg)
+
 ![Mechanical clock.  (picture 1)](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/mch%20clk%201.jpg)                                                   
 
