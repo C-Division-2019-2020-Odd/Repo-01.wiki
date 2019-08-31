@@ -5,7 +5,7 @@ A clock is an instrument used to measure, keep, and indicate time. The clock is 
  ![picture 3](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/mch%20clock3.jpg)
 picture 1
 --------------------------------------------------------------------------------------------------------------------
-                      ##  #      *Working principle*
+                        #      *Working principle*
 
 Even though we saw through our history clocks that use many different physical processes, oscillation represent the basis for every single one of them, and all of them have similar analog parts that will be describe here. To measure time, clock need to have power source, oscillating object that repeats its motion over and over again, controller device that captures those oscillating beats into series of pulses (via friction). These pulses are then collected into the chain of counters that have standardized length (seconds, minutes, hours, etc.). Finally, time counter is then relayed to the display indicator, which showcases results in a human-readable form.
 
