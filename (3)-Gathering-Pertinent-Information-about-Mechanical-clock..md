@@ -1,5 +1,5 @@
-# **Don’t  watch the clock; do what it does. KEEP MOVING.
-                                                                                                   ## **- Sam Levenson
+# **Don’t  watch the clock; do what it does. KEEP MOVING.     Sam Levenson
+                                                                                              
 
 # Information Sources.
 
