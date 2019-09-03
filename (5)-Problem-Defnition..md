@@ -12,7 +12,7 @@
 # CONSTRAINTS:
 ## Dimensions 1.5 X 1 X 1 feet.
 ## Budget < Rs.4000 INR
-# FUNCTIONS
+# FUNCTIONS:
 ## Must show hours,minutes and seconds.
 ## LED lighting.
 ## Accurate seconds count.
