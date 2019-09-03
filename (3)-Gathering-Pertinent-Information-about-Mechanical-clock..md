@@ -31,6 +31,23 @@ Mechanical clocks tell time using gears. They have two important parts: a mainsp
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/image1.3.jpg)
 
 
+## Applications in daily life.
+Before clocks were invented, ancient civilizations used to keep track of time by the movement of the sun. Now in the 21st century, imagine if there are no clocks and we would have to take note of the position of the sun in order to reach work on time, wake up in the morning on time etc. The fact that these tasks would sound impossible without the aid of clocks just shows how important clocks have become in our lives now. In this fast paced society, each of our action is based on time; reaching work, leaving work, meeting up with friends and even sleeping. Since time is so important, the clock was invented not long ago to help us manage our time better.
+
+The clock can be considered the most important tool of our era. A life without clocks to tell us the time and help manage our activities would be in a mess and chaos. Wall clocks that we use in homes, offices or schools not only fulfill their basic purpose of telling time, but can come in a variety of shapes, colors and sizes that can add to the look of the décor in our homes or offices. By using wall clocks we can add color to a dull office wall or make our work table look more stylish. Manufacturers now make wall clocks in a variety of shapes and sizes that can be themed. For example if the theme of your room is sunset, you can purchase fitting themed clocks that suit the look of your room.
+
+Clocks make a good present and gifts as well. If you are buying a present for a young boy, you could get a clock themed to his favorite cartoon that he can put in his room. Be it stylish looking clocks that you are buying for friends and relatives or souvenirs clocks for your colleagues at work; they always make great presents for anyone.
+
+In the earlier times before clocks came about, a method that people used to keep track of time was by sun dials. They would erect an object, mostly a rod, in the ground and keep track of the shadow of that object in order to keep track of time. The length and position of the shadow would indicate the time. However these 'clocks' could only be used when there was the presence of the sun, proving to be futile in the night time and during stormy weather when the sun was hidden.
+
+Aside from increasing the accuracy of clocks to tell time accurately, manufacturers also focus on the various types of designs of clocks for different purposes. Clocks can be religiously themed or made in a stylish shape. Religious or inspirational clocks usually have pictures in them. There are no limitations on the types of designs that manufacturers can come up with as long as they are thinking with an open mind. You might even be surprised yet amazed at some of the designs of clocks.
+
+Clocks, without any doubt, are one of the most important devices in the modern world. Aside from adding life to the interiors of our home, they ensure we are punctual and doing work on time.
+
+
+
+
+
 
 
 
