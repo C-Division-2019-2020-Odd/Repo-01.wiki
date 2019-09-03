@@ -3,9 +3,8 @@
 ----------------------------------------------------------------------------------------------------------------------------
 ## Clock must be table mounted.
 ## Should have digital display.
-## User friendly.
 ## Completely automated.
-## Visible in light also.
+## Visible in night also.
 
 
 --------------------------------------------------------------------------------------------------------------------------
@@ -14,8 +13,7 @@
 ## Budget < Rs.4000 INR
 # FUNCTIONS:
 ## Must show hours,minutes and seconds.
-## LED lighting.
-## Accurate seconds count.
+
 --------------------------------------------------------------------------------------------------------------------------
 
 
