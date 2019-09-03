@@ -45,8 +45,29 @@ Aside from increasing the accuracy of clocks to tell time accurately, manufactur
 Clocks, without any doubt, are one of the most important devices in the modern world. Aside from adding life to the interiors of our home, they ensure we are punctual and doing work on time.
 
 
+
+
+
+
+
+
+
+# LEGO
+# Lego clock is the by-product of mechanical which is immensly using recent technologies to make peoples life better by reducing size and making more user friendly.
+
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/timetwister3.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/timetwistertwo1.jpg)
+
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/timetwistertwo2.jpg)
+
+
+[link](http://tiltedtwister.com/timetwister2.html)
+
 # Refrences and links.
 ## Image 1.1 
+[lego clock](http://tiltedtwister.com/timetwister2.html)
+
 
 
 
