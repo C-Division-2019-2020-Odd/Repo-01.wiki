@@ -5,8 +5,8 @@
 ## Should have digital display.
 ## Completely automated.
 ## Visible in night also.
-
-
+## Clock must run on electricity
+## It should be as light as possible and good looking 
 --------------------------------------------------------------------------------------------------------------------------
 # CONSTRAINTS:
 ## Dimensions 1.5 X 1 X 1 feet.
