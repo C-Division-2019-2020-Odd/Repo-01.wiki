@@ -14,7 +14,8 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |4|What are the dimensions you needed?| 1 x 0.75 x 0.75 feet|----|----| Yes |
 |5|Do you want alaram in it?| No | Yes |----|----|
 |6|Which type of material would you like to have? | As much light as possible,Good looking.| Yes | ----|----|
-|7|What kind of features do you expect?|It must show minutes,hours and seconds.| Yes |----|----|
+|7|What kind of features do you expect?|It must show 3 variables minutes,hours and seconds.| ---- |----| Yes |
 |8|Do you need any beep sounds in it?| Yes | Yes |----|----|
 |9|What must be the energy source for the clock?| Electricity | Yes | ---- | ----|
-|10|
+|10|Whether you need 12hr or 24hr format?| 12 hr format | ---- | -----| Yes|
+|11|Do you want night mode in it?|Yes, just put few LED light so that clock is visible in night or dark.|----|----| Yes |
