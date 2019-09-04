@@ -39,7 +39,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## * Alaram is not mandatory.
 ## * It has to run on electricity.
 ## * Asthetic.
-
+## * It should be of digital one
 
 -------------------------------------------------------------------------------------------------------------------------
 
