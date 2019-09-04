@@ -69,7 +69,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 
 --------------------------------------------------------------------------------------------------------------------------
 # FINAL PROBLEM DEFINITION
-We have to design a mechanical clock which should work on electrical energy and based on recent technologies.It should be aesthetic and built with good material and it must be as light as possible.The clock must  like it should make beep sound for every hours and as it is kept on table it should be visible in night also therefore it must have lighting facility.As it is placed on table its dimensions should not be more than 1 x 0.75 x 0.75 feet. It must show minutes ,hours, and seconds accurately. It must have 12 hour format and must have 4-5 LED's and total cost should not exceed Rs 4000.It should completely  work automatically.
+## We have to design a mechanical clock which should work on electrical energy and based on recent technologies.It should be aesthetic and built with good material and it must be as light as possible.The clock must  like it should make beep sound for every hours and as it is kept on table it should be visible in night also therefore it must have lighting facility.As it is placed on table its dimensions should not be more than 1 x 0.75 x 0.75 feet. It must show minutes ,hours, and seconds accurately. It must have 12 hour format and must have 4-5 LED's and total cost should not exceed Rs 4000.It should completely  work automatically.
 
  
 
