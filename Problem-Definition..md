@@ -21,14 +21,22 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |11|Do you want night mode in it?|Yes, just put few LED light so that clock is visible in night or dark.|----|----| Yes |
 |12|Do you need any beep sounds in it?| Yes | ----| Yes |----|
 
+--------------------------------------------------------------------------------------------------------------------------
 | Objectives | table top | Aesthetic | Power (must run on electricity) | Cuboidal Shape | Digital display | Score |
 |------------|-----------|--|--|--|--|--|
-|table top   |***********|           |                                 |                 |                 |       |  
-| Aesthetic  |           |           |                                  |                |            
-|Power (must run on electricity)|
-| Cuboidal Shape| 
-| Digital display| 
-| Score|
+|table top   |****|0|0|1|0|1|  
+| Aesthetic  |1|****|0|1|0|2|            
+|Power (must run on electricity)|1|1|****|1|1|4|
+| Cuboidal Shape| 0|0|0|****|0|0|
+| Digital display| 1|1|0|1|****|3|
+--------------------------------------------------------------------------------------------------------------------------
+
+
+## Now prioritize the objectives.
+### 1.Power.
+### 2.Digital display.
+### 3.Aesthetics.
+### 4.Table top.
 
 
 
