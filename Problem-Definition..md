@@ -22,10 +22,10 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 |12|Do you need any beep sounds in it?| Yes | ----| Yes |----|
 
 | Objectives | table top | Aesthetic | Power (must run on electricity) | Cuboidal Shape | Digital display | Score |
-|--|--|--|--|--|--|--|
-|table top|
-| Aesthetic|
-| Power (must run on electricity)|
+|------------|-----------|--|--|--|--|--|
+|table top   |***********|           |                                 |                 |                 |       |  
+| Aesthetic  |           |           |                                  |                |            
+|Power (must run on electricity)|
 | Cuboidal Shape| 
 | Digital display| 
 | Score|
