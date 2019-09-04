@@ -27,7 +27,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 | Aesthetic|
 | Power (must run on electricity)|
 | Cuboidal Shape| 
-| Digital| 
+| Digital display| 
 | Score|
 
 
