@@ -75,7 +75,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 # PROBLEM DEFINITION 1.2
 ## The clock must have the functions like it should make beep sound for every hours and as it is kept on table it should be visible in night also therefore it must have lighting facility.
 --------------------------------------------------------------------------------------------------------------------------
-# CONSTRAINTS
+# PROBLEM DEFINITION 1.3
 ## As it is placed on table its dimensions should not be more than 1 x 0.75 x 0.75 feet. It must show minutes ,hours, and seconds accurately. It must have 12 hour format and must have 4-5 LED's and total cost should not exceed Rs 4000.It should completely  work automatically.
 -------------------------------------------------------------------------------------------------------------------------- 
 
