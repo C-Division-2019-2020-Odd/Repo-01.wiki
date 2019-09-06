@@ -29,7 +29,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## * visibility in dark
 --------------------------------------------------------------------------------------------------------------------------
 | Objectives | table top |  Power (must run on electricity) | visibility in dark | Digital display | Score |
-|------------|-----------|--|--|--|--|--|
+|------------|-----------|--|--|--|--|
 |table top   |****|0|0|0|0|              
 |Power (must run on electricity)|1|****|1|1|3|
 |visibility in dark|1|0|****|0|2|
