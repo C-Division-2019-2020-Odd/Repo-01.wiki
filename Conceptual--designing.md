@@ -27,11 +27,11 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 ##  FUNCTIONS OF THE SYSTEM
 
-#1.Displaying by LED
-#2.Making beep sound
-#3.Rotatory function
-#4.Transmit motion
-#5.conversion of energy
-#6.sound monitoring
-#7.pace making
+## 1. Displaying by LED
+## 2. Making beep sound
+## 3. Rotatory function
+## 4. Transmit motion
+## 5. conversion of energy
+## 6. sound monitoring
+## 7. pace making
  
