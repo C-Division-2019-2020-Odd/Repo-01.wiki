@@ -24,32 +24,32 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 -------------------------------------------------------------------------------------------------------------------------
 #OBJECTIVES
 ## * Clock should be table top.
-## * Alaram is not mandatory.
 ## * It has to run on electricity.
 ## * It should be of digital one
-## * visibility in dark------------------------------------------------------------------------------------------------------------------------
-| Objectives | table top | Aesthetic | Power (must run on electricity) | Cuboidal Shape | Digital display | Score |
+## * visibility in dark
+--------------------------------------------------------------------------------------------------------------------------
+| Objectives | table top |  Power (must run on electricity) | visibility in dark | Digital display | Score |
 |------------|-----------|--|--|--|--|--|
-|table top   |****|0|0|1|0|1|              
-|Power (must run on electricity)|1|1|****|1|1|4|
-| Digital display| 1|1|0|1|****|3|
+|table top   |****|0|0|0|0|              
+|Power (must run on electricity)|1|****|1|1|3|
+|visibility in dark|1|0|****|0|2|
+| Digital display| 0|1|1|****|2|
 --------------------------------------------------------------------------------------------------------------------------
 ## Now prioritize the objectives.
 ### 1.Power.
 ### 2.Digital display.
-### 3.Aesthetics.
-### 4.Table top.
+### 3.visibility in night
+### 4.Table mounted.
 
 # PROBLEM DEFINITION 1.1
 ## Design a mechanical clock which works on recent technology principles reliable with digital display in table mounted it must be aesthetic as light as possible and cuboidal in shape.
 -------------------------------------------------------------------------------------------------------------------------
 
 #FUNCTIONS
-## * Visible in night also.
 ## * Beep sounds must be there.
 
 # PROBLEM DEFINITION 1.2
-## The clock must have the functions like it should make beep sound for every hours and as it is kept on table it should be visible in night also therefore it must have lighting facility.
+## The clock must have the functions like it should make beep sound for every hours.
 --------------------------------------------------------------------------------------------------------------------------
 
 #CONSTRAINTS
