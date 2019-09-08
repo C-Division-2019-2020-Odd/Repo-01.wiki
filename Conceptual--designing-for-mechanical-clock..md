@@ -38,3 +38,13 @@ We have to design a mechanical clock which should work on electrical energy and 
  
 --------------------------------------------------------------------------------------------------------------------------
 # Different concepts of making mechanical clock.
+--------------------------------------------------------------------------------------------------------------------------
+# Model 1.
+![Picture 1.1](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego1.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego2.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego3.jpg)
+
+--------------------------------------------------------------------------------------------------------------------------
+# Model 2.
+
+
