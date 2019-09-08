@@ -36,3 +36,5 @@ We have to design a mechanical clock which should work on electrical energy and 
 ## 6. sound monitoring
 ## 7. pace making
  
+--------------------------------------------------------------------------------------------------------------------------
+# Different concepts of making mechanical clock.
