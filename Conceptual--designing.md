@@ -4,6 +4,7 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 |sl.no|INPUT|OUTPUT|
+|----|----|----|
 |1|Electrical energy|Sound energy,mechanical energy|
 |2|LED|Display in dark|
 |3|Weight|Provide energy|
