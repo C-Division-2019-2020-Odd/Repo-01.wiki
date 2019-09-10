@@ -47,9 +47,14 @@ We have to design a mechanical clock which should work on electrical energy and 
 --------------------------------------------------------------------------------------------------------------------------
 # Model 2.
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_1.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_3.jpg)![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_4.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_3.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_4.jpg)
 
 --------------------------------------------------------------------------------------------------------------------------
 # Model 3.
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_2.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_1.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_4.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_3.jpg)
 
 
