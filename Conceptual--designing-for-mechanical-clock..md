@@ -49,3 +49,7 @@ We have to design a mechanical clock which should work on electrical energy and 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_1.jpg)
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_3.jpg)![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_4.jpg)
 
+--------------------------------------------------------------------------------------------------------------------------
+# Model 3.
+
+
