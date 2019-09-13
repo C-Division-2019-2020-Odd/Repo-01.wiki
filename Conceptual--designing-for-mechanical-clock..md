@@ -54,8 +54,8 @@ We have to design a mechanical clock which should work on electrical energy and 
 |frames|provide proper infrastructure|proper shape|
 --------------------------------------------------------------------------------------------------------------------------
 **USER MACHINE INTERACTION**
-|Sl.no.|User action|Machine behaviour|
-|------|-----------|------------------|
+| Sl.no.| User action| Machine behaviour|
+|-------|------------|-----------l-------|
 |1|switching on the mechanism|switched on,program runs,motor rotates,sensor sense,stepper motor rotates,the digital numbers start changing| 
 |if dark, user switch on LED|shows time in dark| 
 
