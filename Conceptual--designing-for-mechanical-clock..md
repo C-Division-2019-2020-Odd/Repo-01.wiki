@@ -28,7 +28,7 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 ##  FUNCTIONS OF THE SYSTEM
 
-## 1.clock table mounted
+## 1.Placing of clock
 ## 2.shape of clock
 ## 3.clock handling
 ## 4.clock box container
@@ -81,3 +81,6 @@ We have to design a mechanical clock which should work on electrical energy and 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_3.jpg)
 
 
+--------------------------------------------------------------------------------------------------------------------------
+|Functions| Mean 1 | Mean 2 | Mean 3 | Mean 4|
+|--|--|--|--|--|
