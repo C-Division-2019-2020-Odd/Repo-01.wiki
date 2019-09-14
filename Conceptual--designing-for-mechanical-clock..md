@@ -43,45 +43,18 @@ We have to design a mechanical clock which should work on electrical energy and 
 ## 13.clock convenience
 
 --------------------------------------------------------------------------------------------------------------------------
-**FUNCTION TREE** 
+**FUNCTIONAL TREE** 
 --------------------------------------------------------------------------------------------------------------------------
-**GLASS BOX**
-|INPUT|FUNCTIONS|OUTPUT|
-|-----|---------|------|
-|electrical energy|energy conversion---->rotating mechanisms|sound energy, heat energy|
-|switch and command of arduino|starting of machine--->give commands to motors--->rotation of digitals|
-|LED|make clock visible in light|display in dark|
-|frames|provide proper infrastructure|proper shape|
+
 --------------------------------------------------------------------------------------------------------------------------
 **USER MACHINE INTERACTION**
 | Sl.no.| User action| Machine behaviour|
-|-------|------------|-----------l-------|
+|-------|------------|-----------------|
 |1|switching on the mechanism|switched on,program runs,motor rotates,sensor sense,stepper motor rotates,the digital numbers start changing| 
-|if dark, user switch on LED|shows time in dark| 
+|2|if dark, user switch on LED|shows time in dark| 
 
 --------------------------------------------------------------------------------------------------------------------------
-# Different concepts of making mechanical clock.
---------------------------------------------------------------------------------------------------------------------------
-# Model 1.
-![Picture 1.1](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego1.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego2.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/lego3.jpg)
 
---------------------------------------------------------------------------------------------------------------------------
-# Model 2.
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_1.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_3.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw3_4.jpg)
-
---------------------------------------------------------------------------------------------------------------------------
-# Model 3.
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_2.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_1.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_4.jpg)
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/tmtw4_3.jpg)
-
-
---------------------------------------------------------------------------------------------------------------------------
 # MORPHOLOGICAL CHART
 
 |Functions| Mean 1 | Mean 2 | Mean 3 |
