@@ -68,7 +68,24 @@ Visibility in night | LED |Radium | Optical fiber |
 --------------------------------------------------------------------------------------------------------------------------
 # USER MACHINE INTERACTION
 |Sl no.| User interaction |Sl no. | Machine Behaviour
-|1.| Set time |   |      |  
+|-----|----|---|----|
+|1.| Set time |   |      |
+|  |          | 2.| Take time as output |
+|  |          | 3.|Set the hours |
+|  |          | 4.|Set the minutes |
+|  |          | 5.|Set the seconds |
+|  |          | 6.|If there is no light then clock will send signal to the LED's |
+|  |          | 7.|Turn on the LED's |
+|  |          | 8.|If there is light around the clocks, send signal to LED's|
+|  |          | 9.| Turn of the LED's | 
+|  |          | 10.|Receive signal for every hour |
+|  |          | 11.|Send signal to the buzzer |
+|  |          | 12.| Buzzer creates beep sound for every hour |
+
+
+
+
+  
 
 
 
