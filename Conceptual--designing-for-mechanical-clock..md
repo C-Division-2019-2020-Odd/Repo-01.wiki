@@ -82,11 +82,21 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 --------------------------------------------------------------------------------------------------------------------------
+                                             # MORPHOLOGICAL CHART
+
 |Functions| Mean 1 | Mean 2 | Mean 3 |
 |--|--|--|--|
 |Energy | Electricity | Solar | Perpetual Motion |
 |Placing| With stand  | with wheels| ------------|
-|Shape  |
+|Shape  | Cuboidal    | Pyramid| Hexagonal |
+| Sound |Beep |Speaker| Electric bell|
+| No light sensor | Manual | Photo diode | Proximity sensor |
+|Rotation | Gears | Stepper motor | DC motor |
+|Representation of hour | Flaps | Hands | LED |
+|Representation of minutes | Flaps | Hands | LED |
+|Representation of seconds | Flaps | Hands |LED |
+|Handling | Plastic | Rubber | Wood|
+Visibility in night | LED |Radium | Optical fiber | 
 
 
 
