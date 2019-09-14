@@ -4,7 +4,7 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 
-|sl.no|INPUT|OUTPUT|
+|Sl.no|INPUT|OUTPUT|
 |----|----|----|
 |1|Set time|Display time|
 |2|sence no light|turn on LED|
@@ -24,9 +24,9 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 --------------------------------------------------------------------------------------------------------------------------
+#  FUNCTIONAL DECOMPOSITION
 
-
-##  FUNCTIONS OF THE SYSTEM
+#  FUNCTIONS OF THE SYSTEM
 
 ## 1.Placing of clock
 ## 2.shape of clock
@@ -46,15 +46,9 @@ We have to design a mechanical clock which should work on electrical energy and 
 **FUNCTIONAL TREE** 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/TREE2.png)
 --------------------------------------------------------------------------------------------------------------------------
-
+# GLASS BOX
 --------------------------------------------------------------------------------------------------------------------------
-**USER MACHINE INTERACTION**
-| Sl.no.| User action| Machine behaviour|
-|-------|------------|-----------------|
-|1|switching on the mechanism|switched on,program runs,motor rotates,sensor sense,stepper motor rotates,the digital numbers start changing| 
-|2|if dark, user switch on LED|shows time in dark| 
 
---------------------------------------------------------------------------------------------------------------------------
 
 # MORPHOLOGICAL CHART
 
@@ -71,6 +65,10 @@ We have to design a mechanical clock which should work on electrical energy and 
 |Representation of seconds | Flaps | Hands |LED |
 |Handling | Plastic | Rubber | Wood|
 Visibility in night | LED |Radium | Optical fiber | 
+--------------------------------------------------------------------------------------------------------------------------
+# USER MACHINE INTERACTION
+|Sl no.| User interaction |Sl no. | Machine Behaviour
+|1.| Set time |   |      |  
 
 
 
