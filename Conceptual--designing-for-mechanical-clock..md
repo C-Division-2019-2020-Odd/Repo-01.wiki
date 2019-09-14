@@ -82,8 +82,11 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 --------------------------------------------------------------------------------------------------------------------------
-|Functions| Mean 1 | Mean 2 | Mean 3 | Mean 4|
-|--|--|--|--|--|
+|Functions| Mean 1 | Mean 2 | Mean 3 |
+|--|--|--|--|
+|Energy | Electricity | Solar | Perpetual Motion |
+|Placing| With stand  | with wheels| ------------|
+|Shape  |
 
 
 
@@ -102,7 +105,4 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 
---------------------------------------------------------------------------------------------------------------------------# Morphological Chart
---------------------------------------------------------------------------------------------------------------------------|Function|Mean 1|Mean 2|Mean 3|
-|-------|-----|-----|-----|
-|Energy | Electricity | Solar | Perpetual Motion|
+
