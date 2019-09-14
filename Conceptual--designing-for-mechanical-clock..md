@@ -82,7 +82,7 @@ We have to design a mechanical clock which should work on electrical energy and 
 
 
 --------------------------------------------------------------------------------------------------------------------------
-                                             # MORPHOLOGICAL CHART
+# MORPHOLOGICAL CHART
 
 |Functions| Mean 1 | Mean 2 | Mean 3 |
 |--|--|--|--|
