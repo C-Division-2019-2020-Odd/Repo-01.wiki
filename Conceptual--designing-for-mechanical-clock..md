@@ -34,7 +34,8 @@ we have to design a mechanical clock which should workon electrical energy,it mu
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/PowerPoint%20Slide%20Show%20-%20%5BPresentation1%5D%20-%20PowerPoint%2015-09-2019%2007_04_01%20(2).png)
 ----------------------------------------------------------------------------------------------------------------------
 # USER MACHINE INTERACTION
-|Sl no.| User interaction |Sl no. | Machine Behavio|-----|----|
+|Sl no.| User interaction |Sl no. | Machine Behaviour|
+|-----|----|-------|------|
 |1.| Set time |   |      |
 |  |          | 2.| Take time as output |
 |  |          | 3.|Set the hours |
@@ -66,7 +67,7 @@ Visibility in night | LED |Radium | Optical fiber |
 --------------------------------------------------------------------------------------------------------------------------
 # CONCEPTUAL DESIGNS
 ## Design 1
-https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/MODEL%201.jpeg
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/MODEL%201.jpeg)
 
 
 ## Design 2
