@@ -10,7 +10,8 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/PowerPoint%20Slide%20Show%20-%20%5BBLACK%20BOX%5D%20-%20PowerPoint%2014-09-2019%2012_51_08%20(2).png)
 --------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------
-#  FUNCTIONAL DECOMPOSITION
+** FUNCTIONAL DECOMPOSITION **
+## Functions
 ## 1.Placing of clock
 ## 2.shape of clock
 ## 3.clock handling
