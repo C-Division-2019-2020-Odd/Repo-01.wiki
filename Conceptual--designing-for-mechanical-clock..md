@@ -1,5 +1,5 @@
 **PROBLEM DEFINITION**
-we have to design a mechanical clock which should workon electrical energy,it must be as light as possible.it shuold make sound like beeping as indication of completion of every hour.it should visible in dark,should be portable,dimensions should not be more than 1xO.75xO.75 feet,it must show seconds, minutes and hours,it should be of 12 hours format,cost should not exceed Rs.4OOO,it should work automatically.
+we have to design a mechanical clock which should workon electrical energy,it must be as light as possible.it shuold make sound like beeping as indication of completion of every hour.it should visible in dark,should be table mounted,dimensions should not be more than 1xO.75xO.75 feet,it must show seconds, minutes and hours,it should be of 12 hours format,cost should not exceed Rs.4OOO,it should work automatically.
 
 
 --------------------------------------------------------------------------------------------------------------------------
