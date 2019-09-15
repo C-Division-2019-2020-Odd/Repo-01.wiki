@@ -15,7 +15,7 @@ we have to design a mechanical clock which should workon electrical energy,it mu
 --------------------------------------------------------------------------------------------------------------------------
 --------------------------------------------------------------------------------------------------------------------------
 # FUNCTIONAL DECOMPOSITION
-## Functions
+
 ## 1.Placing of clock
 ## 2.shape of clock
 ## 3.clock handling
