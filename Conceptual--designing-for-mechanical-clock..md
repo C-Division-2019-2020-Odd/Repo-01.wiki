@@ -44,7 +44,7 @@ we have to design a mechanical clock which should workon electrical energy,it mu
 --------------------------------------------------------------------------------------------------------------------------
 
 # GLASS BOX
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/glass%20box%20upload.jpg)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/gb.png)
 
 --------------------------------------------------------------------------------------------------------------------------
 # MORPHOLOGICAL CHART
