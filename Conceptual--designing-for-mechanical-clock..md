@@ -3,10 +3,6 @@ we have to design a mechanical clock which should workon electrical energy,it mu
 
 
 --------------------------------------------------------------------------------------------------------------------------
-|Sl.no|INPUT|OUTPUT|
-|----|----|----|
-|1|Set time|Display time|
-|2|sence no light|turn on LED|
 
 --------------------------------------------------------------------------------------------------------------------------
 # Black Box
