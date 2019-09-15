@@ -34,7 +34,7 @@ we have to design a mechanical clock which should workon electrical energy,it mu
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/PowerPoint%20Slide%20Show%20-%20%5BPresentation1%5D%20-%20PowerPoint%2015-09-2019%2007_04_01%20(2).png)
 --------------------------------------------------------------------------------------------------------------------------
 # GLASS BOX
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/12.png)
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/glass%20box%20upload.jpg)
 --------------------------------------------------------------------------------------------------------------------------
 # USER MACHINE INTERACTION
 |Sl no.| User interaction |Sl no. | Machine Behaviour
