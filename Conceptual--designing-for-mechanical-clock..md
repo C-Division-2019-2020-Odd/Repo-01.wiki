@@ -26,7 +26,7 @@
 ## 13.clock convenience
 --------------------------------------------------------------------------------------------------------------------------
 # Functional tree
-
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/PowerPoint%20Slide%20Show%20-%20%5BPresentation1%5D%20-%20PowerPoint%2015-09-2019%2007_04_01%20(2).png)
 --------------------------------------------------------------------------------------------------------------------------
 # GLASS BOX
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/12.png)
