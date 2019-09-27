@@ -14,11 +14,11 @@
 |--|--|--|--|
 |  Automatic          | ++  | Datum  |++ |
 |          Portability  |   - |  Datum | ++|
-|Power efficient            |  +  |  Datum | +|
+|Power efficient            |  +  |  Datum | -|
 |  Sensors          |  +  | Datum  | ++|
 | + score           |  31  |0  | 47|
-|     - score       |  8  | 0  | 0|
-|    Total        |  23  |   0|47 |
+|     - score       |  8  | 0  | 7|
+|    Total        |  23  |   0|40 |
 
 ---------------------------------------------------------------------------------------------------------------------
 ### **JUSTIFICATIONS:**
@@ -27,15 +27,15 @@
 |   Concept 1  |  --  |--    |--    |
 | | Automatic|++ |Same mechanism for  hours,seconds and minutes representation |
 | |Portable |- | |
-| |Power efficient| +| |
-| |Sensors |+ | |
+| |Power efficient| +| It require 3-4 motors|
+| |Sensors |+ | It has 2 types of sensors |
 |Concept 2 | | | |
 | | Automatic|Datum | Same mechanism for  hours,seconds and minutes representation|
 | |Portable |Datum | |
-| |Power efficient| Datum| |
-| |Sensors |Datum | |
+| |Power efficient| Datum|It require 3-4 motors |
+| |Sensors |Datum | It has 2 types of sensors|
 |Concept 3 | | | |
 | | Automatic|++ |Different mechanism for hours,seconds and minutes representation |
 | |Portable |++ |Have roatory wheels |
-| |Power efficient|+ | |
-| |Sensors |++ | It has two types of sensors |
+| |Power efficient|-|It require more motors |
+| |Sensors |++ | It has 2-3 types of sensors |
