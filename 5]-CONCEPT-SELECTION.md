@@ -16,7 +16,7 @@
 |          Portability  |    |  Datum | |
 |Power efficient            |    |  Datum | |
 |  Sensors          |    | Datum  | |
-| + score           |    | Datum  | |
-|     - score       |    | Datum  | |
-|    Total        |    |   Datum| |
+| + score           |    |0  | |
+|     - score       |    | 0  | |
+|    Total        |    |   0| |
 
