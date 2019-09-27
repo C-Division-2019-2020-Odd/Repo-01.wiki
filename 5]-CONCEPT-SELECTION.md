@@ -35,7 +35,7 @@
 | |Power efficient| Datum| |
 | |Sensors |Datum | |
 |Concept 3 | | | |
-| | Automatic|++ | |
-| |Portable |++ | |
+| | Automatic|++ |Different mechanism for hours,seconds and minutes representation |
+| |Portable |++ |Have roatory wheels |
 | |Power efficient|+ | |
-| |Sensors |++ | |
+| |Sensors |++ | It has two types of sensors |
