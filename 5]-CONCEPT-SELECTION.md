@@ -25,9 +25,17 @@
 | Design no. | Objective | Score given  | Justification  |
 | -- | -- | -- | -- |
 |   Concept 1  |  --  |--    |--    |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| | Automatic| | |
+| |Portable | | |
+| |Power efficient| | |
+| |Sensors | | |
+|Concept 2 | | | |
+| | Automatic| | |
+| |Portable | | |
+| |Power efficient| | |
+| |Sensors | | |
+|Concept 3 | | | |
+| | Automatic| | |
+| |Portable | | |
+| |Power efficient| | |
+| |Sensors | | |
