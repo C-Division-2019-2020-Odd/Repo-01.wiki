@@ -12,11 +12,11 @@
 ###  **PUGH CHART**
 | OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | 
 |--|--|--|--|
-|  Automatic          |    | Datum  | |
-|          Portability  |    |  Datum | |
-|Power efficient            |    |  Datum | |
-|  Sensors          |    | Datum  | |
-| + score           |    |0  | |
-|     - score       |    | 0  | |
-|    Total        |    |   0| |
+|  Automatic          | ++  | Datum  |++ |
+|          Portability  |   - |  Datum | ++|
+|Power efficient            |  +  |  Datum | +|
+|  Sensors          |  +  | Datum  | ++|
+| + score           |  31  |0  | 47|
+|     - score       |  8  | 0  | 0|
+|    Total        |  23  |   0|47 |
 
