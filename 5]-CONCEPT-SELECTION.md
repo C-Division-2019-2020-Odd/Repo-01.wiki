@@ -25,17 +25,17 @@
 | Design no. | Objective | Score given  | Justification  |
 | -- | -- | -- | -- |
 |   Concept 1  |  --  |--    |--    |
-| | Automatic| | |
-| |Portable | | |
-| |Power efficient| | |
-| |Sensors | | |
+| | Automatic|++ | |
+| |Portable |- | |
+| |Power efficient| +| |
+| |Sensors |+ | |
 |Concept 2 | | | |
-| | Automatic| | |
-| |Portable | | |
-| |Power efficient| | |
-| |Sensors | | |
+| | Automatic|Datum | |
+| |Portable |Datum | |
+| |Power efficient| Datum| |
+| |Sensors |Datum | |
 |Concept 3 | | | |
-| | Automatic| | |
-| |Portable | | |
-| |Power efficient| | |
-| |Sensors | | |
+| | Automatic|++ | |
+| |Portable |++ | |
+| |Power efficient|+ | |
+| |Sensors |++ | |
