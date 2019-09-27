@@ -10,4 +10,5 @@
 | 4.    |       Sensors     |     6   |
 ----------------------------------------------------------------------------------------------------------------------------
 ###  **PUGH CHART**
-| OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2
+| OBJECTIVES | DESIGN IDEA 1 | DESIGN IDEA 2 | DESIGN IDEA 3 | 
+|--|--|--|--|--|
