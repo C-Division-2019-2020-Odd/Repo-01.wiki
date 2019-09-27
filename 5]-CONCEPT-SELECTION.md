@@ -25,12 +25,12 @@
 | Design no. | Objective | Score given  | Justification  |
 | -- | -- | -- | -- |
 |   Concept 1  |  --  |--    |--    |
-| | Automatic|++ | |
+| | Automatic|++ |Same mechanism for  hours,seconds and minutes representation |
 | |Portable |- | |
 | |Power efficient| +| |
 | |Sensors |+ | |
 |Concept 2 | | | |
-| | Automatic|Datum | |
+| | Automatic|Datum | Same mechanism for  hours,seconds and minutes representation|
 | |Portable |Datum | |
 | |Power efficient| Datum| |
 | |Sensors |Datum | |
