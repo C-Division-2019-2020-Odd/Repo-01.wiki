@@ -27,6 +27,27 @@
 |7|+score|39|0|51|
 |8|-score|0|0|-9|
 |9|total|39|0|42|
+--------------------------------------------------------------------------------------------------------------------------
+
+### **JUSTIFICATIONS:**
+
+| Design no. | Objective | Score given  | Justification  |
+| -- | -- | -- | -- |
+|   Concept 1  |  --  |--    |--    |
+| | Automatic|++ |Same mechanism for  hours,seconds and minutes representation |
+| |Portable |- | |
+| |Power efficient| +| It require 3-4 motors|
+| |Sensors |+ | It has 2 types of sensors |
+|Concept 2 | | | |
+| | Automatic|Datum | Same mechanism for  hours,seconds and minutes representation|
+| |Portable |Datum | |
+| |Power efficient| Datum|It require 3-4 motors |
+| |Sensors |Datum | It has 2 types of sensors|
+|Concept 3 | | | |
+| | Automatic|++ |Different mechanism for hours,seconds and minutes representation |
+| |Portable |++ |Have roatory wheels |
+| |Power efficient|-|It require more motors |
+| |Sensors |++ | It has 2-3 types of sensors |
 
 
 
