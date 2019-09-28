@@ -1,4 +1,13 @@
 ###   **IDENTIFIED AND PRIORITIZED OBJECTIVES**
+
+1.Automatic
+
+2.Portability
+
+3.Power efficient
+
+4.Sensors
+
 ----------------------------------------------------------------------------------------------------------------------------
 # Weights assigned to prioritized objectives : 
 
