@@ -33,7 +33,7 @@
 
 | Design no. | Objective | Score given  | Justification  |
 | -- | -- | -- | -- |
-|   Concept 1  |  --  |--    |--    |
+|   Concept 1  |   |   |    |
 | | Automatic|++ |Same mechanism for  hours,seconds and minutes representation |
 | |Portable |- | It is portable |
 | |Power efficient| +| It require 3-4 motors|
