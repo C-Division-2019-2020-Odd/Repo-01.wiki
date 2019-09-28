@@ -35,18 +35,18 @@
 | -- | -- | -- | -- |
 |   Concept 1  |  --  |--    |--    |
 | | Automatic|++ |Same mechanism for  hours,seconds and minutes representation |
-| |Portable |- | |
+| |Portable |- | It is portable |
 | |Power efficient| +| It require 3-4 motors|
 | |Sensors |+ | It has 2 types of sensors |
 |Concept 2 | | | |
 | | Automatic|Datum | Same mechanism for  hours,seconds and minutes representation|
-| |Portable |Datum | |
+| |Portable |Datum |It is portable |
 | |Power efficient| Datum|It require 3-4 motors |
 | |Sensors |Datum | It has 2 types of sensors|
 |Concept 3 | | | |
 | | Automatic|++ |Different mechanism for hours,seconds and minutes representation |
-| |Portable |++ |Have roatory wheels |
-| |Power efficient|-|It require more motors |
+| |Portable |++ |It is portable and will be movable on the surface as it has wheeels |
+| |Power efficient|-|It require more motors (7-8) |
 | |Sensors |++ | It has 2-3 types of sensors |
 
 
