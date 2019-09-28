@@ -1,3 +1,18 @@
+**Identified and preoritised objectives**
+
+1.Energy source
+
+2.Digital display
+
+3.Building material
+
+4.Shape
+
+5.Table mounted or portability
+
+6.alarm
+
+
 **Assigning weights to prioritised objectives**
 
 |sl.no|objectives|weights|
