@@ -12,4 +12,4 @@
  |material|0|0|
  |data|1|1|
  |energy|1|1|
- |adapted arrangement|1|1|
+ |adaptial arrangement|1|1|
