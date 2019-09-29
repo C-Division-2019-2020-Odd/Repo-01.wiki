@@ -44,7 +44,7 @@
 |9|total|39|0|42|
 --------------------------------------------------------------------------------------------------------------------------
 
-### **JUSTIFICATIONS:**
+### **JUSTIFICATIONS OF PUGH CHART:**
 
 | Design no. | Objective | Score given  | Justification  |
 | -- | -- | -- | -- |
