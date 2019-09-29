@@ -8,16 +8,17 @@
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/Screenshot%20(14).png)
 
+
 **INTERACTION TABLE**
 
 1.time setup unit
 
- |material|0|
+|material|0|
 
- |data|1|
-
- |energy|0|
-
- |spatial arrangement|1|
+|data|1|
+|----|--|
+|energy|0|
+|spatial arrangement|1|
+ 
 
 -----------------------------------------------------------------------------------------------------------------------
