@@ -5,7 +5,7 @@
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/Identified%20list%20of%20subsystems%20-%20Google%20Drawings%20-%20Google%20Chrome%2029-09-2019%2002_33_21%20(2).png)
 
 
-**INTRODUCTION TABLE**
+**INTERACTION TABLE**
 
 1.time setup unit
 
