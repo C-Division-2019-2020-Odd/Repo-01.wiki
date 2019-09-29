@@ -64,6 +64,9 @@
 | |Power efficient|-|It require more motors (7-8) |
 | |Sensors |++ | It has 2-3 types of sensors |
 
+-------------------------------------------------------------------------------------------------------------------------
+## SELECTED CONCEPT
+
 
 
 
