@@ -28,7 +28,7 @@
 
 
 
-**PUG CHART**
+**PUGH CHART**
 
 
 | sl.no | objectives | design idea 1 | design idea 2 | design idea 3 |
@@ -65,7 +65,7 @@
 | |Sensors |++ | It has 2-3 types of sensors |
 
 -------------------------------------------------------------------------------------------------------------------------
-## SELECTED CONCEPT
+## SELECTED DESIGN
 
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/123456.jpg)
 
