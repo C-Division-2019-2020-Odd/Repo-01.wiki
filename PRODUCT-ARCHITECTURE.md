@@ -12,12 +12,12 @@
 
 1.time setup unit
 
+ |material|0|
 
- |------|mechanism unit|sensor unit|
- |------|--------------|-----------|
- |material|0|0|
- |data|1|1|
- |energy|0|0|
- |spatial arrangement|1|1|
+ |data|1|
+
+ |energy|0|
+
+ |spatial arrangement|1|
 
 -----------------------------------------------------------------------------------------------------------------------
