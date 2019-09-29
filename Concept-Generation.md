@@ -62,13 +62,10 @@ Visibility in night | LED |Radium | Optical fiber |
 --------------------------------------------------------------------------------------------------------------------------
 # CONCEPTUAL DESIGNS
 ## Design 1
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/prateek%20model.jpeg)
-
 
 ## Design 2
 
-![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/hyty.jpg)
-
+## Design 3
   
 
 
