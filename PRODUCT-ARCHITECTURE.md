@@ -1,4 +1,4 @@
-****## CLUSTERING OF FUNCTIONAL TREE
+## CLUSTERING OF FUNCTIONAL TREE
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/CTF.png)
 
 ## IDENTFIED LIST OF SUBSYSTEMS
