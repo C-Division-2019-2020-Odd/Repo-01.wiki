@@ -3,3 +3,6 @@
 
 **SPRINT 2**
 ![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/clock2.jpeg)
+
+**SPRINT  3**
+![](https://github.com/C-Division-2019-2020-Odd/Repo-01/blob/master/clock5.jpeg)
