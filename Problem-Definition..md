@@ -27,19 +27,6 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## * It has to run on electricity.
 ## * It should be of digital one
 ## * visibility in dark
---------------------------------------------------------------------------------------------------------------------------
-| Objectives | table top |  Power (must run on electricity) | visibility in dark | Digital display | Score |
-|------------|-----------|--|--|--|--|
-|table top   |****|0|0|0|0|              
-|Power (must run on electricity)|1|****|1|1|3|
-|visibility in dark|1|0|****|0|2|
-| Digital display| 0|1|1|****|2|
---------------------------------------------------------------------------------------------------------------------------
-## Now prioritize the objectives.
-### 1.Power.
-### 2.Digital display.
-### 3.visibility in night
-### 4.Table mounted.
 
 # PROBLEM DEFINITION 1.1
 ## Design a mechanical clock which works on recent technology principles reliable with digital display in table mounted it must be aesthetic as light as possible and cuboidal in shape.
