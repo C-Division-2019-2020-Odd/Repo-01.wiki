@@ -2,8 +2,7 @@
 # NEED STATEMENT
 ### A Mechanical Clock:
 
-An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a reliable mechanical clock for the company using recent technology.
-
+An old watch manufacturer wants to install a unique clock in the lounge area of their manufacturing unit. Company being known for its history and quality, they prefer to showcase a functioning mechanical clock. You are supposed to build a mechanical clock for the company.
 # Questions to the client:
 
 |Sl. No | Questions | Answers  | Objective | Function | Constraint|
@@ -29,14 +28,14 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## * visibility in dark
 
 # PROBLEM DEFINITION 1.1
-## Design a mechanical clock which works on recent technology principles reliable with digital display in table mounted it must be aesthetic as light as possible and cuboidal in shape.
+## Design a mechanical clock which works with digital display The clock should be table mounted, must be aesthetically pleasing, as light in weight as possible and cuboidal in shape.
 -------------------------------------------------------------------------------------------------------------------------
 
 # FUNCTIONS
 ## * Beep sounds must be there.
 
 # PROBLEM DEFINITION 1.2
-## We have to design a mechanical clock which should work on electrical energy and based on recent technologies. It should be aesthetic and built with good material and it must be as light as possible. The clock must like it should make beep sound for every hours.
+## Design a mechanical clock which works with digital display The clock should be table mounted, must be aesthetically pleasing, as light in weight as possible and cuboidal in shape. The clock must make beep sound for every hour indication.
 --------------------------------------------------------------------------------------------------------------------------
 
 # CONSTRAINTS
@@ -47,7 +46,7 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 ## * Must have 4-5 LED to make it visible in night.
 
 # PROBLEM DEFINITION 1.3
-## Design a mechanical clock which should work on electrical energy. It should be aesthetic and built with good material and it must be as light as possible. The clock must make beep sound for every hours and will be kept on a table. It should be visible even in night. The overall dimensions of the clock should not be more than 1 x 0.75 x 0.75 feet. It must show hours, minutes and seconds. It must have 12 hour format and must have 4-5 LED's and total cost should not exceed Rs.4000. It should completely  work automatically.
+## Design a mechanical clock which works with digital display The clock should be table mounted, must be aesthetically pleasing, as light in weight as possible and cuboidal in shape. The clock must make beep sound for every hour indication. The clock will be kept on a table. It should be visible even in night. The overall dimensions of the clock should not be more than 1 x 0.75 x 0.75 feet. It must show hours, minutes and seconds. It must have 12 hour format and must have 4-5 LED's and total cost should not exceed Rs.4000. It should completely work automatically.
 
 
 
