@@ -23,9 +23,10 @@ An old watch manufacturer wants to install a unique clock in the lounge area of 
 -------------------------------------------------------------------------------------------------------------------------
 # OBJECTIVES
 ## * Clock should be table top.
-## * It has to run on electricity.
-## * It should be of digital one
-## * visibility in dark
+## * The clock should have digital display.
+## * Clock should be aesthetically pleasing.
+## * Cuboidal in shape
+## * Light in weight
 
 # PROBLEM DEFINITION 1.1
 ## Design a mechanical clock which works with digital display The clock should be table mounted, must be aesthetically pleasing, as light in weight as possible and cuboidal in shape.
